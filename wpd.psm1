@@ -262,6 +262,8 @@ function Get-WpdFzfArgument {
     $fzfArgs = @(
         '--with-shell=cmd /s/c'
         '--ansi'
+        # Muted current-line highlight; the terminal theme's default is too bright.
+        '--color=bg+:#3b4048,fg+:#e6e6e6,hl:#e5c07b,hl+:#e5c07b,gutter:-1'
         '--cycle'
         '--exact'
         '--no-multi'
